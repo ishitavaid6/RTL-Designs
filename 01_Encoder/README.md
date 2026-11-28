@@ -1,7 +1,7 @@
 # 8:3 Encoder using Verilog HDL
 
 ## Overview
-Designed and simulated an 8:3 combinational encoder in Verilog HDL. The design converts a one-hot 8-bit input into its corresponding 3-bit binary output.
+Designed and simulated an 8:3 combinational encoder in Verilog HDL. The design converts a one-hot input (8 inputs; input 0 is implied when `in[7:1]` is all zero) into its corresponding 3-bit binary output.
 
 ## Features
 - Behavioral Verilog implementation
@@ -18,16 +18,19 @@ Designed and simulated an 8:3 combinational encoder in Verilog HDL. The design c
 
 ## Test Cases
 
-| Input | Output |
-|-------|--------|
-|00000001|001|
-|00000010|010|
-|00000100|011|
-|00001000|100|
-|00010000|100|
-|00100000|101|
-|01000000|110|
-|10000000|111|
+| `in[7:1]` | `out[3:1]` |
+|---|---|
+|0000000|000 (input 0, or no input)|
+|0000001|001|
+|0000010|010|
+|0000100|011|
+|0001000|100|
+|0010000|101|
+|0100000|110|
+|1000000|111|
+|any other pattern (not one-hot)|000 (default)|
+
+Input 0 has no wire of its own: when none of `in[7:1]` is high, the output is 000.
 
 ## Simulation Waveform
 

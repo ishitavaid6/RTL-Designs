@@ -1,0 +1,24 @@
+# Simulation outputs
+sim/out/
+*.vvp
+*.vcd
+*.fst
+*.ghw
+
+# Vivado project and cache files
+*.jou
+*.log
+*.str
+*.cache/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+*.xpr
+.Xil/
+vivado*.backup.*
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/

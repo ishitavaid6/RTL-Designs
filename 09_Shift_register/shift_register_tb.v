@@ -16,7 +16,7 @@ clk=0;
 reset=1;
 serial_in=0;
 $display("Time\tReset\tSerial_in\tOutput");
-$monitor("%0t\t%bt%b\t%b",$time,reset,serial_in,q);
+$monitor("%0t\t%b	%b\t%b",$time,reset,serial_in,q);
 #10;
 reset =0;
 serial_in = 1;

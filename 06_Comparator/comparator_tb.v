@@ -14,7 +14,7 @@ comparator DUT(
 
 initial begin
 $display("Time\tA\tB\ta>b\ta<b\ta=b");
-$monitor("%0t\t%bt%b\t%b\t%b\t%b",$time,a,b,a_gt_b,a_lt_b,a_eq_b);
+$monitor("%0t\t%b	%b\t%b\t%b\t%b",$time,a,b,a_gt_b,a_lt_b,a_eq_b);
 a = 4'b0000; b = 4'b0000;
 #10;
 a = 4'b0001; b = 4'b0000;
